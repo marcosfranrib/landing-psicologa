@@ -1,0 +1,12 @@
+# macOS / Windows metadados
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de editor
+.vscode/
+.idea/
+
+# Temporários
+*.tmp
+*.log

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanessa Andrade | Psicóloga Clínica — TCC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-linen text-charcoal font-sans antialiased overflow-x-hidden relative">
+
+  <!-- Textura editorial sutil sobre toda a página -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Cabeçalho Minimalista -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-500 py-5 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="#" class="group flex flex-col leading-none">
+        <span class="font-serif text-2xl md:text-[1.65rem] font-medium tracking-tight text-sage group-hover:text-terracotta transition-colors">
+          Vanessa Andrade
+        </span>
+        <span class="text-[10px] uppercase tracking-[0.22em] text-sage-soft mt-1">
+          Psicóloga Clínica • TCC
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-9 text-sm font-medium text-sage/85">
+        <a href="#sinais" class="hover:text-terracotta transition-colors">Quando buscar</a>
+        <a href="#metodo" class="hover:text-terracotta transition-colors">O Método TCC</a>
+        <a href="#sobre" class="hover:text-terracotta transition-colors">Sobre mim</a>
+        <a href="#duvidas" class="hover:text-terracotta transition-colors">Dúvidas</a>
+      </nav>
+
+      <a href="https://wa.me/5521999999999?text=Ol%C3%A1%20Vanessa%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sess%C3%B5es."
+         target="_blank" rel="noopener noreferrer"
+         class="magnetic-btn inline-flex items-center gap-2 text-xs md:text-sm font-medium px-4 md:px-5 py-2.5 rounded-full bg-sage text-linen hover:bg-terracotta shadow-sm">
+        <span>Agendar conversa</span>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION — Editorial, Assimétrica & Acolhedora -->
+    <section class="relative min-h-screen flex items-center pt-28 pb-16 md:pt-32 md:pb-24 px-6 md:px-12 overflow-hidden">
+      <!-- Formas orgânicas decorativas de fundo com parallax -->
+      <div class="parallax-el absolute -top-24 -right-24 w-96 h-96 md:w-[34rem] md:h-[34rem] rounded-full bg-sand/70 blur-3xl pointer-events-none" data-speed="0.06"></div>
+      <div class="parallax-el absolute bottom-0 -left-20 w-72 h-72 rounded-full bg-sage/5 blur-2xl pointer-events-none" data-speed="-0.04"></div>
+
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Coluna de Texto -->
+        <div class="lg:col-span-7 relative z-10">
+          <div class="reveal inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sage/15 bg-linen/80 backdrop-blur-sm mb-7">
+            <span class="w-2 h-2 rounded-full bg-terracotta animate-pulse"></span>
+            <span class="text-[11px] uppercase tracking-[0.18em] font-medium text-sage-soft">
+              Terapia Cognitivo-Comportamental • CRP 05/00000
+            </span>
+          </div>
+
+          <h1 class="reveal reveal-delay-1 font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] leading-[1.03] tracking-tight text-sage font-normal">
+            Quando a mente <br class="hidden sm:block">
+            não desliga, <br>
+            <em class="text-terracotta font-normal italic">o corpo sente</em> o cansaço.
+          </h1>
+
+          <p class="reveal reveal-delay-2 mt-7 text-base md:text-lg text-charcoal/75 max-w-xl leading-relaxed font-light">
+            Um espaço de escuta acolhedora e baseada em ciência para desacelerar pensamentos acelerados, compreender seus padrões emocionais e construir uma rotina mais leve — no seu tempo.
+          </p>
+
+          <div class="reveal reveal-delay-3 mt-10 flex flex-col sm:flex-row sm:items-center gap-5">
+            <a href="https://wa.me/5521999999999?text=Ol%C3%A1%20Vanessa%2C%20gostaria%20de%20conversar%20sobre%20disponibilidade%20de%20hor%C3%A1rios%20para%20terapia."
+               target="_blank" rel="noopener noreferrer"
+               class="magnetic-btn inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-terracotta text-linen font-medium text-sm md:text-base shadow-lg shadow-terracotta/20 hover:bg-terracotta-dark">
+              <!-- Ícone WhatsApp minimalista -->
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+              </svg>
+              <span>Conversar pelo WhatsApp</span>
+            </a>
+
+            <a href="#metodo" class="inline-flex items-center gap-2 text-sm font-medium text-sage hover:text-terracotta transition-colors px-2 py-2 group">
+              <span>Entender como funciona</span>
+              <svg class="w-4 h-4 transform group-hover:translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="reveal reveal-delay-3 mt-10 pt-6 border-t border-sage/10 flex items-center gap-6 text-xs text-sage-soft">
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+              <span>Sessões Online (todo o Brasil)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+              <span>Presencial no Rio de Janeiro</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Visual — Composição Editorial Assimétrica + Selo Giratório -->
+        <div class="lg:col-span-5 relative flex justify-center lg:justify-end">
+          <div class="reveal reveal-delay-2 relative w-full max-w-sm md:max-w-md">
+            
+            <!-- Moldura em arco (editorial arch) -->
+            <div class="relative rounded-t-[180px] rounded-b-[28px] overflow-hidden bg-sand aspect-[4/5] shadow-2xl shadow-sage/10 border border-white/50 group">
+              <img src="assets/img/c4065426.png"
+                   alt="Retrato editorial da psicóloga Vanessa Andrade, especialista em TCC"
+                   class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                   onerror="this.src='https://placehold.co/400x500/EBE4D8/2C3E35?text=Vanessa+Andrade'">
+
+              <!-- Etiqueta sutil sobreposta no topo/base -->
+              <div class="absolute bottom-5 left-5 right-5 bg-linen/88 backdrop-blur-md rounded-2xl p-4 border border-white/60 shadow-sm">
+                <span class="block text-[10px] uppercase tracking-[0.18em] font-semibold text-terracotta mb-1">
+                  CRP 05/00000 • Online e Presencial
+                </span>
+                <p class="font-serif italic text-sage text-lg leading-snug">
+                  “Não se trata de controlar todos os pensamentos, mas de mudar a sua relação com eles.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Selo circular giratório flutuante (Quebra de grid) -->
+            <div class="hidden sm:flex absolute -top-6 -left-8 w-28 h-28 items-center justify-center bg-linen rounded-full shadow-xl shadow-sage/10 border border-sand">
+              <svg viewBox="0 0 100 100" class="w-full h-full animate-spin-slow">
+                <defs>
+                  <path id="circlePath" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0"/>
+                </defs>
+                <text font-size="8.6" font-weight="500" letter-spacing="2.3" fill="#2C3E35">
+                  <textPath href="#circlePath" startOffset="0%">
+                    • ESCUTA ACOLHEDORA • TCC
+                  </textPath>
+                </text>
+              </svg>
+              <span class="absolute text-terracotta font-serif text-xl italic">VA</span>
+            </div>
+
+            <!-- Card flutuante pequeno no canto inferior direito -->
+            <div class="animate-float hidden md:flex items-center gap-3 absolute -bottom-5 -right-6 bg-sage text-linen px-4 py-3 rounded-2xl shadow-xl">
+              <div class="w-2.5 h-2.5 rounded-full bg-terracotta"></div>
+              <div class="text-xs leading-tight">
+                <span class="block font-medium">Agenda aberta</span>
+                <span class="text-linen/70">Novas vagas para este mês</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MARQUEE RIBBON — Tipografia em movimento -->
+    <div class="bg-sage text-linen py-4 overflow-hidden border-y border-sage-light/40">
+      <div class="flex whitespace-nowrap animate-marquee w-max">
+        <div class="flex items-center gap-10 px-5 font-serif text-2xl md:text-3xl italic font-light tracking-wide">
+          <span>Acolhimento</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Clareza Mental</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Evidência Científica</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Escuta sem Julgamento</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Autonomia Emocional</span>
+          <span class="text-terracotta text-lg">✦</span>
+        </div>
+        <div class="flex items-center gap-10 px-5 font-serif text-2xl md:text-3xl italic font-light tracking-wide" aria-hidden="true">
+          <span>Acolhimento</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Clareza Mental</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Evidência Científica</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Escuta sem Julgamento</span>
+          <span class="text-terracotta text-lg">✦</span>
+          <span>Autonomia Emocional</span>
+          <span class="text-terracotta text-lg">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. STORYTELLING — "Quando é hora de pausar" -->
+    <section id="sinais" class="py-24 md:py-32 px-6 md:px-12 relative">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <div class="lg:col-span-5 reveal">
+            <span class="text-[11px] uppercase tracking-[0.22em] font-semibold text-terracotta">
+              Identificação
+            </span>
+            <h2 class="font-serif text-4xl md:text-5xl text-sage mt-3 leading-[1.1]">
+              Talvez você tenha se acostumado a carregar <em class="italic">peso demais</em> em silêncio.
+            </h2>
+            <p class="mt-5 text-charcoal/75 leading-relaxed font-light">
+              A terapia não precisa esperar uma crise para começar. Muitas vezes, ela é o lugar onde você finalmente entende por que está se sentindo esgotada(o) mesmo quando “parece estar tudo bem”.
+            </p>
+          </div>
+
+          <!-- Lista interativa com micro-interações no hover -->
+          <div class="lg:col-span-7 divide-y divide-sage/15 border-y border-sage/15">
+            
+            <article class="group py-7 cursor-default reveal">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs font-medium text-terracotta/90 tracking-widest">01</span>
+                  <h3 class="font-serif text-2xl md:text-3xl text-sage mt-1 group-hover:translate-x-2 transition-transform duration-300">
+                    Ansiedade e mente acelerada
+                  </h3>
+                  <p class="mt-2.5 text-sm md:text-base text-charcoal/70 font-light max-w-lg leading-relaxed">
+                    A sensação de estar sempre antecipando problemas, com dificuldade para descansar de verdade ou aproveitar o momento presente.
+                  </p>
+                </div>
+                <span class="text-sage/30 group-hover:text-terracotta transition-colors text-2xl mt-2">→</span>
+              </div>
+            </article>
+
+            <article class="group py-7 cursor-default reveal reveal-delay-1">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs font-medium text-terracotta/90 tracking-widest">02</span>
+                  <h3 class="font-serif text-2xl md:text-3xl text-sage mt-1 group-hover:translate-x-2 transition-transform duration-300">
+                    Autocrítica e perfeccionismo exaustivo
+                  </h3>
+                  <p class="mt-2.5 text-sm md:text-base text-charcoal/70 font-light max-w-lg leading-relaxed">
+                    A cobrança constante por dar conta de tudo, acompanhada da culpa quando precisa dizer “não” ou diminuir o ritmo.
+                  </p>
+                </div>
+                <span class="text-sage/30 group-hover:text-terracotta transition-colors text-2xl mt-2">→</span>
+              </div>
+            </article>
+
+            <article class="group py-7 cursor-default reveal reveal-delay-2">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs font-medium text-terracotta/90 tracking-widest">03</span>
+                  <h3 class="font-serif text-2xl md:text-3xl text-sage mt-1 group-hover:translate-x-2 transition-transform duration-300">
+                    Relacionamentos e limites difíceis
+                  </h3>
+                  <p class="mt-2.5 text-sm md:text-base text-charcoal/70 font-light max-w-lg leading-relaxed">
+                    Padrões que se repetem nos vínculos afetivos, familiares ou profissionais, gerando desgaste emocional.
+                  </p>
+                </div>
+                <span class="text-sage/30 group-hover:text-terracotta transition-colors text-2xl mt-2">→</span>
+              </div>
+            </article>
+
+            <article class="group py-7 cursor-default reveal reveal-delay-3">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="text-xs font-medium text-terracotta/90 tracking-widest">04</span>
+                  <h3 class="font-serif text-2xl md:text-3xl text-sage mt-1 group-hover:translate-x-2 transition-transform duration-300">
+                    Esgotamento e transições de vida
+                  </h3>
+                  <p class="mt-2.5 text-sm md:text-base text-charcoal/70 font-light max-w-lg leading-relaxed">
+                    Mudanças de carreira, perdas ou fases em que você sente que precisa se reencontrar e recalibrar suas prioridades.
+                  </p>
+                </div>
+                <span class="text-sage/30 group-hover:text-terracotta transition-colors text-2xl mt-2">→</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. STICKY SCROLLYTELLING — O Ciclo da TCC -->
+    <section id="metodo" class="py-24 md:py-32 px-6 md:px-12 bg-sand/60 relative rounded-t-[40px] md:rounded-t-[64px]">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Coluna Sticky (Fixa durante a rolagem no desktop) -->
+          <div class="lg:col-span-5 lg:sticky lg:top-32">
+            <span class="text-[11px] uppercase tracking-[0.22em] font-semibold text-terracotta">
+              Terapia Cognitivo-Comportamental
+            </span>
+            <h2 class="font-serif text-4xl md:text-5xl text-sage mt-3 leading-[1.08]">
+              Como a mente encontra <em class="italic">clareza</em> na prática.
+            </h2>
+            <p class="mt-5 text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+              A TCC é uma abordagem colaborativa, prática e estruturada. Em vez de apenas reviver o passado, olhamos juntos para como o que você pensa hoje influencia o que você sente e faz.
+            </p>
+
+            <!-- Indicador visual animado do estágio atual -->
+            <div class="mt-10 hidden lg:flex items-center gap-4">
+              <div class="w-16 h-16 rounded-full border border-sage/20 flex items-center justify-center relative bg-linen">
+                <span id="tcc-active-num" class="font-serif text-2xl text-terracotta italic">01</span>
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.18em] text-sage-soft block">Etapa do ciclo</span>
+                <span id="tcc-active-label" class="font-serif text-xl text-sage">Pensamento</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna dos 3 passos que ativam conforme o scroll -->
+          <div class="lg:col-span-7 space-y-12 md:space-y-20">
+            
+            <div class="tcc-step active border-l-2 border-terracotta pl-7 md:pl-10 py-4" data-num="01" data-label="Pensamento">
+              <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">01 • Pensamento</span>
+              <h3 class="font-serif text-3xl md:text-4xl text-sage mt-2">
+                Identificar padrões automáticos
+              </h3>
+              <p class="mt-4 text-charcoal/75 leading-relaxed font-light text-base md:text-lg">
+                Muitas vezes reagimos a pensamentos que passam rápido demais para questionarmos — como “não sou bom o suficiente” ou “vai dar tudo errado”. O primeiro passo é tornar esses pensamentos visíveis, com curiosidade e sem autocrítica.
+              </p>
+              <div class="mt-6 bg-linen/90 rounded-2xl p-5 border border-white/60 text-sm text-sage/85 italic font-serif text-lg">
+                “Isso é um fato concreto ou uma interpretação ansiosa do momento?”
+              </div>
+            </div>
+
+            <div class="tcc-step border-l-2 border-sage/20 pl-7 md:pl-10 py-4" data-num="02" data-label="Emoção">
+              <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">02 • Emoção</span>
+              <h3 class="font-serif text-3xl md:text-4xl text-sage mt-2">
+                Acolher sem julgamento
+              </h3>
+              <p class="mt-4 text-charcoal/75 leading-relaxed font-light text-base md:text-lg">
+                Quando entendemos de onde vêm a angústia, a raiva ou o medo, deixamos de lutar contra o que sentimos. Você desenvolve ferramentas práticas para regular emoções intensas e se tratar com mais gentileza.
+              </p>
+              <div class="mt-6 bg-linen/90 rounded-2xl p-5 border border-white/60 text-sm text-sage/85 italic font-serif text-lg">
+                “Posso sentir desconforto agora sem que ele defina quem eu sou.”
+              </div>
+            </div>
+
+            <div class="tcc-step border-l-2 border-sage/20 pl-7 md:pl-10 py-4" data-num="03" data-label="Comportamento">
+              <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">03 • Comportamento</span>
+              <h3 class="font-serif text-3xl md:text-4xl text-sage mt-2">
+                Agir com leveza e propósito
+              </h3>
+              <p class="mt-4 text-charcoal/75 leading-relaxed font-light text-base md:text-lg">
+                O objetivo final da TCC é a sua autonomia. Pequenas mudanças sustentáveis no dia a dia criam novas evidências para a mente, permitindo escolhas mais alinhadas aos seus valores e menos guiadas pelo medo.
+              </p>
+              <div class="mt-6 bg-linen/90 rounded-2xl p-5 border border-white/60 text-sm text-sage/85 italic font-serif text-lg">
+                “Um passo possível hoje constrói a confiança que eu preciso amanhã.”
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SOBRE VANESSA ANDRADE — Assimétrico & Humano -->
+    <section id="sobre" class="py-24 md:py-32 px-6 md:px-12 relative">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <div class="lg:col-span-5 reveal">
+          <div class="relative">
+            <!-- Foto da psicóloga no consultório, encaixada exata no card -->
+            <div class="rounded-[28px] overflow-hidden bg-sand aspect-[4/3] relative shadow-xl border border-white/60 group">
+              <img src="assets/img/6e74d0bd.png"
+                   alt="Psicóloga Vanessa Andrade sentada em seu consultório acolhedor"
+                   class="absolute inset-0 w-full h-full object-cover object-center"
+                   onerror="this.src='https://placehold.co/400x460/EBE4D8/2C3E35?text=Consultorio+Vanessa'">
+
+              <!-- Gradiente sutil apenas na base para legibilidade da legenda -->
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-sage/85 via-sage/35 to-transparent pointer-events-none"></div>
+
+              <div class="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4 text-linen">
+                <div>
+                  <span class="block text-[10px] uppercase tracking-[0.2em] text-linen/80 mb-1">
+                    O Espaço • Rio de Janeiro
+                  </span>
+                  <p class="font-serif text-xl md:text-2xl italic leading-snug">
+                    “Ciência com afeto, técnica com humanidade.”
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Elemento decorativo atrás -->
+            <div class="absolute -bottom-5 -right-5 w-32 h-32 rounded-3xl bg-sand -z-10"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal reveal-delay-1">
+          <span class="text-[11px] uppercase tracking-[0.22em] font-semibold text-terracotta">
+            Quem vai te acompanhar
+          </span>
+          <h2 class="font-serif text-4xl md:text-5xl text-sage mt-3 leading-tight">
+            Olá, eu sou Vanessa Andrade.
+          </h2>
+          <div class="mt-6 space-y-4 text-charcoal/75 font-light leading-relaxed text-base md:text-lg">
+            <p>
+              Acredito que um consultório — seja presencial ou pela tela — precisa ser antes de tudo um lugar seguro, sem frieza clínica e sem julgamentos.
+            </p>
+            <p>
+              Sou psicóloga clínica dedicada à <strong class="font-medium text-sage">Terapia Cognitivo-Comportamental (TCC)</strong>, acompanhando jovens adultos e adultos que buscam lidar melhor com a ansiedade, o esgotamento e os desafios da vida cotidiana.
+            </p>
+            <p>
+              Meu compromisso é caminhar ao seu lado com uma escuta atenta, transparente e respeitosa, ajudando você a construir ferramentas reais que façam sentido para a sua história.
+            </p>
+          </div>
+
+          <div class="mt-9 grid grid-cols-1 sm:grid-cols-2 gap-5 pt-7 border-t border-sage/15">
+            <div>
+              <span class="text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">Formação</span>
+              <p class="text-sm text-sage font-medium mt-1">Graduação em Psicologia (UFRJ)*</p>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">Especialização</span>
+              <p class="text-sm text-sage font-medium mt-1">Terapia Cognitivo-Comportamental*</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. COMO FUNCIONA (3 passos simples) -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-linen border-t border-sage/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-[11px] uppercase tracking-[0.22em] font-semibold text-terracotta">
+            Primeiros passos
+          </span>
+          <h2 class="font-serif text-4xl md:text-5xl text-sage mt-3">
+            Começar pode ser mais simples do que parece.
+          </h2>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="reveal bg-sand/45 rounded-3xl p-8 border border-sage/10 hover:border-terracotta/40 transition-colors">
+            <span class="font-serif text-4xl text-terracotta/80 italic">01.</span>
+            <h3 class="font-serif text-2xl text-sage mt-4">Mensagem no WhatsApp</h3>
+            <p class="mt-3 text-sm text-charcoal/70 font-light leading-relaxed">
+              Você me manda um “oi”, tira suas dúvidas sobre valores e encontramos o melhor dia e horário para você.
+            </p>
+          </div>
+
+          <div class="reveal reveal-delay-1 bg-sand/45 rounded-3xl p-8 border border-sage/10 hover:border-terracotta/40 transition-colors">
+            <span class="font-serif text-4xl text-terracotta/80 italic">02.</span>
+            <h3 class="font-serif text-2xl text-sage mt-4">Sessão de acolhimento</h3>
+            <p class="mt-3 text-sm text-charcoal/70 font-light leading-relaxed">
+              Um primeiro encontro de 50 minutos para você contar o que está vivendo e sentir se faz sentido caminharmos juntos.
+            </p>
+          </div>
+
+          <div class="reveal reveal-delay-2 bg-sand/45 rounded-3xl p-8 border border-sage/10 hover:border-terracotta/40 transition-colors">
+            <span class="font-serif text-4xl text-terracotta/80 italic">03.</span>
+            <h3 class="font-serif text-2xl text-sage mt-4">Processo no seu ritmo</h3>
+            <p class="mt-3 text-sm text-charcoal/70 font-light leading-relaxed">
+              Sessões semanais online ou presenciais, com objetivos claros e acompanhamento próximo da sua evolução.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ INTERATIVO — Accordion suave -->
+    <section id="duvidas" class="py-20 md:py-28 px-6 md:px-12">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-12 reveal">
+          <span class="text-[11px] uppercase tracking-[0.22em] font-semibold text-terracotta">
+            Dúvidas frequentes
+          </span>
+          <h2 class="font-serif text-4xl md:text-5xl text-sage mt-3">
+            Perguntas comuns antes da primeira sessão
+          </h2>
+        </div>
+
+        <div class="divide-y divide-sage/15 border-y border-sage/15 reveal">
+          
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-4 group">
+              <span class="font-serif text-2xl text-sage group-hover:text-terracotta transition-colors">
+                A terapia online funciona igual à presencial?
+              </span>
+              <span class="faq-icon text-2xl text-terracotta font-light shrink-0">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+                Sim. Estudos comprovam que a Terapia Cognitivo-Comportamental tem a mesma eficácia no formato online. Você só precisa de um local privativo, internet estável e um fone de ouvido para viver a sessão com conforto e sigilo total.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-4 group">
+              <span class="font-serif text-2xl text-sage group-hover:text-terracotta transition-colors">
+                Qual a duração e a frequência das sessões?
+              </span>
+              <span class="faq-icon text-2xl text-terracotta font-light shrink-0">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+                Cada sessão dura cerca de 50 minutos. No início do processo, recomendamos encontros semanais para criar consistência e aprofundar as estratégias da TCC. Conforme você ganha autonomia, podemos espaçar os encontros.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-4 group">
+              <span class="font-serif text-2xl text-sage group-hover:text-terracotta transition-colors">
+                Você aceita plano de saúde?
+              </span>
+              <span class="faq-icon text-2xl text-terracotta font-light shrink-0">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+                Os atendimentos são particulares, o que garante mais liberdade e personalização no cuidado. Emito recibo com CRP para que você possa solicitar reembolso caso o seu plano de saúde ofereça essa opção.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between text-left gap-4 group">
+              <span class="font-serif text-2xl text-sage group-hover:text-terracotta transition-colors">
+                E se eu não souber exatamente o que falar na primeira vez?
+              </span>
+              <span class="faq-icon text-2xl text-terracotta font-light shrink-0">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner text-sm md:text-base text-charcoal/75 font-light leading-relaxed">
+                Fique completamente tranquila(o). Isso é muito comum. Na primeira sessão, eu vou conduzir a conversa com perguntas leves para te ajudar a organizar o que está sentindo, sem pressão nenhuma.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CTA FINAL — Alta conversão em fundo verde profundo -->
+    <section class="py-24 md:py-32 px-6 md:px-12 bg-sage text-linen relative overflow-hidden rounded-t-[40px] md:rounded-t-[64px]">
+      <!-- Brilho sutil terracota -->
+      <div class="absolute -bottom-32 left-1/2 -translate-x-1/2 w-[38rem] h-[20rem] rounded-full bg-terracotta/20 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-3xl mx-auto text-center relative z-10 reveal">
+        <span class="text-[11px] uppercase tracking-[0.25em] text-terracotta font-medium">
+          Dê o primeiro passo
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl leading-[1.08] mt-4 font-normal">
+          Você não precisa dar conta de tudo <em class="italic text-terracotta">sozinha(o)</em>.
+        </h2>
+        <p class="mt-6 text-linen/75 text-base md:text-lg font-light max-w-xl mx-auto leading-relaxed">
+          Me mande uma mensagem no WhatsApp para verificarmos os horários disponíveis nesta semana e começarmos essa conversa sem compromisso.
+        </p>
+
+        <div class="mt-10">
+          <a href="https://wa.me/5521999999999?text=Ol%C3%A1%20Vanessa%2C%20vim%20pelo%20site%20e%20quero%20agendar%20minha%20primeira%20conversa."
+             target="_blank" rel="noopener noreferrer"
+             class="magnetic-btn inline-flex items-center gap-3 px-8 py-4 rounded-full bg-terracotta text-linen font-medium text-base shadow-2xl shadow-black/25 hover:bg-terracotta-dark">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+            </svg>
+            <span>Agendar minha conversa</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-sage border-t border-linen/10 py-8 px-6 md:px-12 text-linen/60 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+        <span class="font-serif text-base text-linen">Vanessa Andrade</span>
+        <span class="hidden sm:inline">•</span>
+        <span>Psicóloga Clínica — CRP 05/00000</span>
+      </div>
+      <p class="text-center sm:text-right">
+        *Prévia conceitual com dados fictícios. Em caso de crise, ligue para o CVV: <strong class="text-linen/90">188</strong>.
+      </p>
+    </div>
+    <div class="mt-6 pt-5 border-t border-linen/10 text-center">
+      <span>&copy; <span id="footer-year">2025</span> Vanessa Andrade — Psicóloga Clínica. Desenvolvido por <span class="text-linen/90 font-medium">paginou.</span></span>
+    </div>
+  </footer>
+
+  <!-- Scripts de interatividade, scrollytelling e micro-interações -->
+    <script src="js/main.js"></script>
+</body>
+</html>
